@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "required": ["name", "port"],
+  "properties": {
+    "name": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "port": {"type": "integer", "minimum": 1, "maximum": 65535},
+    "mode": {"type": "string", "enum": ["dev", "staging", "prod"]},
+    "replicas": {"type": "integer", "minimum": 1, "maximum": 100},
+    "tags": {
+      "type": "array",
+      "items": {"type": "string"},
+      "minItems": 0,
+      "maxItems": 10
+    },
+    "database": {
+      "type": "object",
+      "required": ["host"],
+      "properties": {
+        "host": {"type": "string"},
+        "port": {"type": "integer", "minimum": 1, "maximum": 65535}
+      }
+    }
+  }
+}

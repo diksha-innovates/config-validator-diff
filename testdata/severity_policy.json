@@ -1,0 +1,8 @@
+{
+  "default": "critical",
+  "rules": [
+    {"path": "/mode", "severity": "warn"},
+    {"path": "/replicas", "severity": "info"},
+    {"path": "/last_deployed", "severity": "info"}
+  ]
+}

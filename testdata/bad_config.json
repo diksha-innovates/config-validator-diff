@@ -1,0 +1,8 @@
+{
+  "name": "Payments_API",
+  "port": 99999,
+  "mode": "canary",
+  "replicas": 0,
+  "tags": [1, 2, 3],
+  "database": {"port": 5432}
+}

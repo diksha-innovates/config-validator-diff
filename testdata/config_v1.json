@@ -1,0 +1,9 @@
+{
+  "name": "payments-api",
+  "port": 8443,
+  "mode": "staging",
+  "replicas": 2,
+  "tags": ["billing"],
+  "database": {"host": "db-staging.internal", "port": 5432},
+  "last_deployed": "2026-01-01T00:00:00Z"
+}

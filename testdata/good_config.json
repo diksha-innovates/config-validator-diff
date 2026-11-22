@@ -1,0 +1,8 @@
+{
+  "name": "payments-api",
+  "port": 8443,
+  "mode": "prod",
+  "replicas": 3,
+  "tags": ["billing", "critical"],
+  "database": {"host": "db.internal", "port": 5432}
+}
