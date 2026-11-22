@@ -1,0 +1,16 @@
+build/
+build-asan/
+build-ubsan/
+.venv/
+results/
+__pycache__/
+*.dSYM
+.DS_Store
+compile_commands.json
+
+# Claude / AI tool files must never be committed
+CLAUDE.md
+**/CLAUDE.md
+CLAUDE.local.md
+.claude/
+.claude*
