@@ -45,7 +45,8 @@ jobs:
           # `diff` intentionally exits 2 (kExitDiffFound) when differences are
           # present -- that is expected here since config_v1/v2 differ. Only
           # treat usage/IO errors (exit code 1) as a smoke-test failure.
-          ./build/config-validator-diff diff --old testdata/config_v1.json --new testdata/config_v2.json --ignore testdata/ignore_volatile.json --policy testdata/severity_policy.json; diff_status=$?
+          diff_status=0
+          ./build/config-validator-diff diff --old testdata/config_v1.json --new testdata/config_v2.json --ignore testdata/ignore_volatile.json --policy testdata/severity_policy.json || diff_status=$?
           if [ "$diff_status" -ne 0 ] && [ "$diff_status" -ne 2 ]; then
             echo "Unexpected exit code from diff: $diff_status"
             exit "$diff_status"
